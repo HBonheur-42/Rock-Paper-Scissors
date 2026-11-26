@@ -1,1 +1,1 @@
-# Odin-project
+# Rock-Paper-Scissors game
