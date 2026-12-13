@@ -10,31 +10,46 @@ function getComputerChoice(){
         return "scissors";
 }
 }
- 
-function getHumanChoice(){
-        let choice = prompt("Enter your choice: ");
-        return choice ;
-    }
-
    let computerChoice = getComputerChoice();
-   let humanChoice = getHumanChoice();
+  let humanChoice = null;
+  humanChoice.addEventListener("click", function (){
+  
+  }) 
    
-   let humanScore = 0;
-   let computerScore = 0;
-   
-   console.log("Computer chose: " + computerChoice);
+  
+    
+   let compchoice  = document.getElementById("computerChoice");
+   function cochoice(){
+    if(computerChoice == "rock"){
+      return "rock" ;
+    }
+    else if(computerChoice == "paper"){
+      return "paper"
+    }
+    else if(computerChoice == "scissors"){
+      return "scissors"
+    }
+    else {
+      return 0 ;
+    }
+   }
+
+   compchoice.textContent = cochoice() ;
+   let player = document.getElementById("plmarks");
+   let comp = document.getElementById("comarks")
 
     function playRound(humanChoice, computerChoice){
     if (humanChoice === computerChoice){
-        return "It's a tie!";
+        return 0;
     }
     else if ((humanChoice === "rock" && computerChoice === "scissors")
          || (humanChoice === "paper" && computerChoice === "rock") 
         || (humanChoice === "scissors" && computerChoice === "paper")){
-return "You win! " ;
+return player++ ;
         }
         else {
-            return "You lose!"
+            return comp++;
         }
     }
-     console.log(playRound(humanChoice, computerChoice));
+     
+    
