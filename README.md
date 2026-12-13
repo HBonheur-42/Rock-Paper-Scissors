@@ -1,1 +1,1 @@
-#Play with the computer the old rock , papers , scissors .
+Play with the computer the old rock , papers , scissors .
