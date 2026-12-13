@@ -1,1 +1,1 @@
-# Rock Paper Scissors game with the computer.
+#Play with the computer the old rock , papers , scissors .
